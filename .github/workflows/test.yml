@@ -202,7 +202,7 @@ jobs:
       uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
     - name: Build and test on Solaris ${{ env.SOLARIS_RELEASE }}
-      uses: vmactions/solaris-vm@1c166978f5a2c1f87f1c9d4d8dd85ae3d1eff6f7 # v1.4.2
+      uses: vmactions/solaris-vm@0789af046d9216799cc19b0e364ca8a2271ed532 # v1.4.3
       with:
         release: ${{ env.SOLARIS_RELEASE }}
         envs: 'GO_VERSION'
